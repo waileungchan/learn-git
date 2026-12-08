@@ -1,0 +1,50 @@
+sarah@dev01 ~ ➜  mkdir story-blog
+
+sarah@dev01 ~ ➜  cd story-blog/
+
+sarah@dev01 ~/story-blog ➜  pwd
+/home/sarah/story-blog
+
+sarah@dev01 ~/story-blog ➜  git init
+hint: Using 'master' as the name for the initial branch. This default branch name
+hint: is subject to change. To configure the initial branch name to use in all
+hint: of your new repositories, which will suppress this warning, call:
+hint:
+hint:   git config --global init.defaultBranch <name>
+hint:
+hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+hint: 'development'. The just-created branch can be renamed via this command:
+hint:
+hint:   git branch -m <name>
+Initialized empty Git repository in /home/sarah/story-blog/.git/
+
+sarah@dev01 story-blog on  master ➜  ls -al
+total 16
+drwxr-sr-x    3 sarah    sarah         4096 Dec  4 14:50 .
+drwxr-sr-x    1 sarah    sarah         4096 Dec  4 14:50 ..
+drwxr-sr-x    6 sarah    sarah         4096 Dec  4 14:50 .git
+
+sarah@dev01 story-blog on  master ➜  git status
+On branch master
+
+No commits yet
+
+nothing to commit (create/copy files and use "git add" to track)
+
+sarah@dev01 story-blog on  master ➜  echo "A Lion lay asleep in the forest" > lion-and-mouse.txt
+
+sarah@dev01 story-blog on  master [?] ➜  ls
+lion-and-mouse.txt
+
+sarah@dev01 story-blog on  master [?] ➜  cat lion-and-mouse.txt
+A Lion lay asleep in the forest
+
+sarah@dev01 story-blog on  master [?] ➜  git status
+On branch master
+
+No commits yet
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        lion-and-mouse.txt
+

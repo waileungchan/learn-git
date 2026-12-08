@@ -1,0 +1,645 @@
+sarah@dev01 ~ ➜  cd story-blog/
+
+sarah@dev01 story-blog on  master ➜  git log
+fatal: your current branch 'master' does not have any commits yet
+
+sarah@dev01 story-blog on  master ✖ ls
+lion-and-mouse.txt
+
+sarah@dev01 story-blog on  master [?] ➜  cat lion-and-mouse.txt
+--------------------------------------------
+      THE LION AND THE MOUSE
+--------------------------------------------
+
+A Lion lay asleep in the forest, his great head resting on his paws.
+
+A timid little Mouse came upon him unexpectedly, and in her fright and haste to get away, ran across the Lion's nose.
+
+Roused from his nap, the Lion laid his huge paw angrily on the tiny creature to kill her.
+
+"Spare me!" begged the poor Mouse. "Please let me go and some day I will surely repay you."
+
+The Lion was much amused to think that a Mouse could ever help him. But he was generous and finally let the Mouse go.
+
+Some days later, while stalking his prey in the forest, the Lion was caught in the toils of a hunter's net.
+
+Unable to free himself, he filled the forest with his angry roaring.
+
+The Mouse knew the voice and quickly found the Lion struggling in the net.
+
+Running to one of the great ropes that bound him, she gnawed it until it parted, and soon the Lion was free.
+
+"You laughed when I said I would repay you," said the Mouse. "Now you see that even a Mouse can help a Lion."
+sarah@dev01 story-blog on  master [?] ➜  git add lion-and-mouse.txt
+
+sarah@dev01 story-blog on  master [+] ➜  git commit -m "Added the lion and mouse story"
+[master (root-commit) 64e65da] Added the lion and mouse story
+ 1 file changed, 23 insertions(+)
+ create mode 100644 lion-and-mouse.txt
+
+sarah@dev01 story-blog on  master ➜  git log
+commit 64e65dabe2f7a4b43ba65a3dbe6afda3b6b2f8f7 (HEAD -> master)
+Author: sarah <sarah@example.com>
+Date:   Fri Dec 4 15:08:30 2026 +0000
+
+    Added the lion and mouse story
+
+sarah@dev01 story-blog on  master ➜  git log --name-only
+commit 64e65dabe2f7a4b43ba65a3dbe6afda3b6b2f8f7 (HEAD -> master)
+Author: sarah <sarah@example.com>
+Date:   Fri Dec 4 15:08:30 2026 +0000
+
+    Added the lion and mouse story
+
+lion-and-mouse.txt
+
+sarah@dev01 story-blog on  master ➜  git log --name-only
+commit 52b04cfdbaec2160f8feeec20d86b94b675f23d5 (HEAD -> master)
+Author: tom <tom@example.com>
+Date:   Fri Dec 4 15:10:52 2026 +0000
+
+    Added a new story
+
+frogs-and-ox.txt
+
+commit 64e65dabe2f7a4b43ba65a3dbe6afda3b6b2f8f7
+Author: sarah <sarah@example.com>
+Date:   Fri Dec 4 15:08:30 2026 +0000
+
+    Added the lion and mouse story
+
+lion-and-mouse.txt
+
+sarah@dev01 story-blog on  master ➜  ls
+frogs-and-ox.txt    lion-and-mouse.txt
+
+sarah@dev01 story-blog on  master ➜  cd
+
+sarah@dev01 ~ ➜  cd learning-app-ecommerce/
+
+sarah@dev01 learning-app-ecommerce on  master [⇡] via 🐘 ➜  ls
+README.md  assets     css        fonts      img        index.php  js         scss       vendors
+
+sarah@dev01 learning-app-ecommerce on  master [⇡] via 🐘 ➜  git status
+On branch master
+Your branch is ahead of 'origin/master' by 3 commits.
+  (use "git push" to publish your local commits)
+
+nothing to commit, working tree clean
+
+sarah@dev01 learning-app-ecommerce on  master [⇡] via 🐘 ➜  git log
+commit bd401e1f37c5b4c6e61f65ffb2a1a0eaa7625a08 (HEAD -> master)
+Author: tej <tej@example.com>
+Date:   Fri Dec 4 15:06:17 2026 +0000
+
+    Update color from red to green
+
+commit 980d0d5a0dbb31f3be231fda63f35d4df9e99c4d
+Author: sarah <sarah@example.com>
+Date:   Fri Dec 4 15:06:17 2026 +0000
+
+    Add instructions to verify application
+
+commit 3bbf0409a609062a3156086770f96b5a3bf1c691
+Author: max <max@example.com>
+Date:   Fri Dec 4 15:06:17 2026 +0000
+
+    Increase interval time to 500
+
+commit e01753fd80bb5efe5c1117bb1e487e7a779fa6a3 (origin/master)
+Merge: 763e2c5 d0a698d
+Author: Mumshad Mannambeth <2704615+mmumshad@users.noreply.github.com>
+Date:   Thu Aug 1 22:58:51 2024 +0800
+
+    Merge pull request #21 from nimeshmora/update-readme-guide-setting-up-env-file-and-fetch
+
+    update readme file on guiding how to setup env file and fetch environment details
+
+commit d0a698d482838f0397cd5ed6031875cac1d831f4
+Author: nimesha <mhnimesh@gmail.com>
+Date:   Thu Aug 1 19:26:01 2024 +0530
+
+    update readme file on guiding how to setup env file and fetch details from it within the index.php
+
+commit 763e2c54af5cc44241e41afeaba822b314ee128e
+Merge: 41c5188 1e3b476
+Author: Mumshad Mannambeth <2704615+mmumshad@users.noreply.github.com>
+Date:   Mon Feb 19 15:14:24 2024 +0800
+
+    Merge pull request #15 from kodekloudhub/nimesha/feature-fetch-db-credentials-via-env-vars
+
+    Update index.php
+
+commit 1e3b476ae4f27c9e4f13b1f18fe6fa7124217b35
+Author: Nimesha Jinarajadasa <mhnimesh@gmail.com>
+Date:   Mon Feb 19 12:30:07 2024 +0530
+
+    Update index.php
+
+    DB Credentials to be fetched via ENV Variables.
+
+commit 41c5188b9f8918ebbf47a72576fc283b7c6fdd35
+Author: srinivas-kk <127077815+srinivas-kk@users.noreply.github.com>
+Date:   Wed Nov 22 00:15:18 2023 +0530
+
+    Update README.md
+
+commit a9954811aa1fd60e89f54e237051ebd6ef76ab4d
+Merge: 7414359 75a96ec
+Author: srinivas-kk <127077815+srinivas-kk@users.noreply.github.com>
+Date:   Tue Nov 21 23:44:57 2023 +0530
+
+    Merge pull request #14 from srinivas-kk/master
+
+    Update README.md
+
+commit 75a96ec85576d0ccccd2a843df4979792beabea0
+Author: srinivas-kk <127077815+srinivas-kk@users.noreply.github.com>
+Date:   Tue Nov 21 23:44:33 2023 +0530
+
+    Update README.md
+
+commit 74143590d156064d6a5fc5f5c0fbd4cdf40a6888
+Author: Mumshad Mannambeth <mmumshad@gmail.com>
+Date:   Mon Jul 6 14:41:22 2020 +0800
+
+    Update README.md
+
+commit 744e000c2cc871525fdfb530fbd2a0af305063d9
+Author: Mumshad Mannambeth <mmumshad@gmail.com>
+Date:   Mon Jul 6 14:11:46 2020 +0800
+
+    Update README.md
+
+commit c9ae7108337bf86b3c3c5b229be524ad26893b14
+Author: Mumshad Mannambeth <mmumshad@gmail.com>
+Date:   Mon Jul 6 12:57:56 2020 +0800
+
+    Update README.md
+
+commit 42f76dcb0c414565b4fbc5da8ae7c8ee4472e512
+Author: Mumshad Mannambeth <mmumshad@gmail.com>
+Date:   Mon Jul 6 12:57:35 2020 +0800
+
+    Update README.md
+
+commit 82dc2d9b4c3196004a6577c8e230587c57f6045f
+Merge: 38b3e9b 04d9422
+Author: Mumshad Mannambeth <mmumshad@gmail.com>
+Date:   Mon Jul 6 12:54:38 2020 +0800
+
+    Merge pull request #4 from suyogpatil/patch-1
+
+    Updates
+
+commit 04d942270711c6223f9b4149955736413e971673
+Author: Suyog Patil <suyogpatil36@gmail.com>
+Date:   Tue Apr 21 21:42:25 2020 +0800
+
+    Updates
+
+commit 38b3e9b61ce9f0aad8732ac2910ac6a1336423b2
+Author: Mumshad Mannambeth <mmumshad@gmail.com>
+Date:   Fri Oct 11 22:26:58 2019 +0800
+
+    Update README.md
+
+commit 06b2618e63bfe105baa4774719017ff4ee4a18b3
+Author: Mumshad Mannambeth <mmumshad@gmail.com>
+Date:   Fri Oct 11 19:01:32 2019 +0800
+
+    Create db-load-script.sql
+
+commit d4105f9a8e8c028093feb0b7391a842be09adf4e
+Author: Mumshad Mannambeth <mmumshad@gmail.com>
+Date:   Fri Oct 11 18:40:09 2019 +0800
+
+    Update README.md
+
+commit 85ef70ea87acd7a76dd013cfd4bff5469ae77dc1
+Author: Mumshad Mannambeth <mmumshad@gmail.com>
+Date:   Fri Oct 11 18:39:56 2019 +0800
+
+           display commits in that range that are ancestors of <commit>,
+           descendants of <commit>, or <commit> itself. If no commit is
+           Show only commits in the specified revision range. When no
+           <revision-range> is specified, it defaults to HEAD (i.e. the whole
+           history leading to the current commit).  origin..HEAD specifies all
+           the commits reachable from the current commit (i.e.  HEAD), but not
+           from origin. For a complete list of ways to spell <revision-range>,
+           see the Specifying Ranges section of gitrevisions(7).
+
+       [--] <path>...
+           Show only commits that are enough to explain how the files that
+           match the specified paths came to be. See History Simplification
+           below for details and other simplification modes.
+
+           Paths may need to be prefixed with -- to separate them from options
+           or the revision range, when confusion arises.
+
+   Commit Limiting
+       Besides specifying a range of commits that should be listed using the
+       special notations explained in the description, additional commit
+       limiting may be applied.
+
+       Using more options generally further limits the output (e.g.
+       --since=<date1> limits to commits newer than <date1>, and using it with
+       --grep=<pattern> further limits to commits whose log message has a line
+       that matches <pattern>), unless otherwise noted.
+
+       Note that these are applied before commit ordering and formatting
+       options, such as --reverse.
+
+       -<number>, -n <number>, --max-count=<number>
+           Limit the number of commits to output.
+
+       --skip=<number>
+           Skip number commits before starting to show the commit output.
+
+       --since=<date>, --after=<date>
+           Show commits more recent than a specific date.
+
+       --since-as-filter=<date>
+           Show all commits more recent than a specific date. This visits all
+           commits in the range, rather than stopping at the first commit
+           which is older than a specific date.
+
+       --until=<date>, --before=<date>
+           Show commits older than a specific date.
+
+       --author=<pattern>, --committer=<pattern>
+           Limit the commits output to ones with author/committer header lines
+           that match the specified pattern (regular expression). With more
+           than one --author=<pattern>, commits whose author matches any of
+           the given patterns are chosen (similarly for multiple
+           --committer=<pattern>).
+
+       --grep-reflog=<pattern>
+           Limit the commits output to ones with reflog entries that match the
+           specified pattern (regular expression). With more than one
+           --grep-reflog, commits whose reflog message matches any of the
+           given patterns are chosen. It is an error to use this option unless
+
+sarah@dev01 learning-app-ecommerce on  master [⇡] via 🐘 ➜  git log -n 3
+commit bd401e1f37c5b4c6e61f65ffb2a1a0eaa7625a08 (HEAD -> master)
+Author: tej <tej@example.com>
+Date:   Fri Dec 4 15:06:17 2026 +0000
+
+    Update color from red to green
+
+commit 980d0d5a0dbb31f3be231fda63f35d4df9e99c4d
+Author: sarah <sarah@example.com>
+Date:   Fri Dec 4 15:06:17 2026 +0000
+
+    Add instructions to verify application
+
+commit 3bbf0409a609062a3156086770f96b5a3bf1c691
+Author: max <max@example.com>
+Date:   Fri Dec 4 15:06:17 2026 +0000
+
+    Increase interval time to 500
+
+sarah@dev01 learning-app-ecommerce on  master [⇡] via 🐘 ➜  git log --name-only
+commit bd401e1f37c5b4c6e61f65ffb2a1a0eaa7625a08 (HEAD -> master)
+Author: tej <tej@example.com>
+Date:   Fri Dec 4 15:06:17 2026 +0000
+
+    Update color from red to green
+
+css/style.css
+
+commit 980d0d5a0dbb31f3be231fda63f35d4df9e99c4d
+Author: sarah <sarah@example.com>
+Date:   Fri Dec 4 15:06:17 2026 +0000
+
+    Add instructions to verify application
+
+README.md
+
+commit 3bbf0409a609062a3156086770f96b5a3bf1c691
+Author: max <max@example.com>
+Date:   Fri Dec 4 15:06:17 2026 +0000
+
+    Increase interval time to 500
+
+js/theme.js
+
+commit e01753fd80bb5efe5c1117bb1e487e7a779fa6a3 (origin/master)
+Merge: 763e2c5 d0a698d
+Author: Mumshad Mannambeth <2704615+mmumshad@users.noreply.github.com>
+Date:   Thu Aug 1 22:58:51 2024 +0800
+
+    Merge pull request #21 from nimeshmora/update-readme-guide-setting-up-env-file-and-fetch
+
+    update readme file on guiding how to setup env file and fetch environment details
+
+commit d0a698d482838f0397cd5ed6031875cac1d831f4
+Author: nimesha <mhnimesh@gmail.com>
+Date:   Thu Aug 1 19:26:01 2024 +0530
+
+    update readme file on guiding how to setup env file and fetch details from it within the index.php
+
+README.md
+
+commit 763e2c54af5cc44241e41afeaba822b314ee128e
+Merge: 41c5188 1e3b476
+Author: Mumshad Mannambeth <2704615+mmumshad@users.noreply.github.com>
+Date:   Mon Feb 19 15:14:24 2024 +0800
+
+    Merge pull request #15 from kodekloudhub/nimesha/feature-fetch-db-credentials-via-env-vars
+
+    Update index.php
+
+commit 1e3b476ae4f27c9e4f13b1f18fe6fa7124217b35
+Author: Nimesha Jinarajadasa <mhnimesh@gmail.com>
+Date:   Mon Feb 19 12:30:07 2024 +0530
+
+    Update index.php
+
+    DB Credentials to be fetched via ENV Variables.
+
+index.php
+
+commit 41c5188b9f8918ebbf47a72576fc283b7c6fdd35
+Author: srinivas-kk <127077815+srinivas-kk@users.noreply.github.com>
+Date:   Wed Nov 22 00:15:18 2023 +0530
+
+    Update README.md
+
+README.md
+
+commit a9954811aa1fd60e89f54e237051ebd6ef76ab4d
+Merge: 7414359 75a96ec
+Author: srinivas-kk <127077815+srinivas-kk@users.noreply.github.com>
+Date:   Tue Nov 21 23:44:57 2023 +0530
+
+    Merge pull request #14 from srinivas-kk/master
+
+    Update README.md
+
+commit 75a96ec85576d0ccccd2a843df4979792beabea0
+Author: srinivas-kk <127077815+srinivas-kk@users.noreply.github.com>
+Date:   Tue Nov 21 23:44:33 2023 +0530
+
+    Update README.md
+
+README.md
+
+commit 74143590d156064d6a5fc5f5c0fbd4cdf40a6888
+Author: Mumshad Mannambeth <mmumshad@gmail.com>
+Date:   Mon Jul 6 14:41:22 2020 +0800
+
+    Update README.md
+
+README.md
+
+commit 744e000c2cc871525fdfb530fbd2a0af305063d9
+Author: Mumshad Mannambeth <mmumshad@gmail.com>
+Date:   Mon Jul 6 14:11:46 2020 +0800
+
+    Update README.md
+
+README.md
+
+commit c9ae7108337bf86b3c3c5b229be524ad26893b14
+Author: Mumshad Mannambeth <mmumshad@gmail.com>
+Date:   Mon Jul 6 12:57:56 2020 +0800
+
+    Update README.md
+
+README.md
+
+commit 42f76dcb0c414565b4fbc5da8ae7c8ee4472e512
+Author: Mumshad Mannambeth <mmumshad@gmail.com>
+Date:   Mon Jul 6 12:57:35 2020 +0800
+
+    Update README.md
+
+README.md
+
+commit 82dc2d9b4c3196004a6577c8e230587c57f6045f
+Merge: 38b3e9b 04d9422
+Author: Mumshad Mannambeth <mmumshad@gmail.com>
+Date:   Mon Jul 6 12:54:38 2020 +0800
+
+    Merge pull request #4 from suyogpatil/patch-1
+
+    Updates
+
+commit 04d942270711c6223f9b4149955736413e971673
+Author: Suyog Patil <suyogpatil36@gmail.com>
+Date:   Tue Apr 21 21:42:25 2020 +0800
+
+    Updates
+
+README.md
+
+commit 38b3e9b61ce9f0aad8732ac2910ac6a1336423b2
+Author: Mumshad Mannambeth <mmumshad@gmail.com>
+Date:   Fri Oct 11 22:26:58 2019 +0800
+
+    Update README.md
+
+README.md
+
+commit 06b2618e63bfe105baa4774719017ff4ee4a18b3
+Author: Mumshad Mannambeth <mmumshad@gmail.com>
+Date:   Fri Oct 11 19:01:32 2019 +0800
+
+    Create db-load-script.sql
+
+assets/db-load-script.sql
+
+commit d4105f9a8e8c028093feb0b7391a842be09adf4e
+Author: Mumshad Mannambeth <mmumshad@gmail.com>
+Date:   Fri Oct 11 18:40:09 2019 +0800
+
+    Update README.md
+
+README.md
+
+commit 85ef70ea87acd7a76dd013cfd4bff5469ae77dc1
+Author: Mumshad Mannambeth <mmumshad@gmail.com>
+Date:   Fri Oct 11 18:39:56 2019 +0800
+
+    Update README.md
+
+README.md
+
+commit 13b6e9ddc867eff30368c7e4f013164a85e2dccb
+Author: Mumshad Mannambeth <mmumshad@gmail.com>
+Date:   Fri Oct 11 18:38:28 2019 +0800
+
+    Delete index.html
+
+index.html
+
+commit 31a622ffa23ea2185a1fad2fec4548af700a976c
+Author: Mumshad Mannambeth <mmumshad@gmail.com>
+Date:   Fri Oct 11 18:38:13 2019 +0800
+
+    Update README.md
+
+README.md
+
+commit d1040bf1eb57efa69ac82cae3d4a28cfbece302e
+Author: Mumshad Mannambeth <mmumshad@gmail.com>
+Date:   Thu Oct 10 15:21:09 2019 +0800
+
+    Update index.html
+
+index.html
+
+commit ccbc85286e58d68913bc9a8669a50d625bda85b8
+Author: Mumshad Mannambeth <mmumshad@gmail.com>
+Date:   Thu Oct 10 15:19:30 2019 +0800
+
+    Update index.html
+
+index.html
+
+commit ae0fefd5ff9f49719103e07066ea34c6cc2e39af
+Author: Mumshad Mannambeth <mmumshad@gmail.com>
+Date:   Thu Oct 10 15:17:49 2019 +0800
+
+    Update index.html
+
+index.html
+
+commit b8a2c2b84d9309b822ddce7cd8b156ed71fe14be
+Author: mmumshad <mmumshad@gmail.com>
+Date:   Wed Oct 2 15:45:56 2019 +0800
+
+    add images
+
+img/c-1.png
+img/c-2.png
+img/c-3.png
+img/c-4.png
+img/c-5.png
+img/c-6.png
+img/c-7.png
+img/c-8.png
+
+commit 247f68ff7188aa9a0011eca3b557ffd14cb99aff
+Author: mmumshad <mmumshad@gmail.com>
+Date:   Wed Oct 2 15:42:58 2019 +0800
+
+    updates
+
+img/c-1.jpg
+img/c-2.jpg
+img/c-3.jpg
+img/c-4.jpg
+img/c-5.jpg
+img/c-6.jpg
+img/c-7.jpg
+img/c-8.jpg
+index.html
+index.php
+
+commit 0e2f83ba599a3ce7cf9024d470c297f344fbb67a
+Author: mmumshad <mmumshad@gmail.com>
+Date:   Wed Oct 2 15:17:33 2019 +0800
+
+    updates
+
+css/style.css
+index.php
+
+commit 8f2fe8f2a5b3c91bfd7817ddd7b769a8590de1a1
+Author: mmumshad <mmumshad@gmail.com>
+Date:   Wed Oct 2 14:48:58 2019 +0800
+
+    First commit
+
+.gitignore
+README.md
+css/bootstrap-theme.min.css
+css/bootstrap.min.css
+css/responsive.css
+css/style.css
+css/style.css.map
+fonts/FontAwesome.otf
+fonts/Linearicons-Free.eot
+fonts/Linearicons-Free.svg
+fonts/Linearicons-Free.ttf
+fonts/Linearicons-Free.woff
+fonts/Linearicons-Free.woff2
+fonts/fontawesome-webfont.eot
+fonts/fontawesome-webfont.svg
+fonts/fontawesome-webfont.ttf
+fonts/fontawesome-webfont.woff
+fonts/fontawesome-webfont.woff2
+fonts/glyphicons-halflings-regular.eot
+fonts/glyphicons-halflings-regular.svg
+fonts/glyphicons-halflings-regular.ttf
+fonts/glyphicons-halflings-regular.woff
+fonts/glyphicons-halflings-regular.woff2
+img/c-1.jpg
+img/c-2.jpg
+img/c-3.jpg
+img/c-4.jpg
+img/c-5.jpg
+img/c-6.jpg
+img/c-7.jpg
+img/c-8.jpg
+img/favicon.png
+img/logo-2.png
+img/logo.png
+img/slider.jpg
+index.html
+index.php
+js/bootstrap.min.js
+js/jquery-1.12.4.min.js
+js/min/emran.min.js
+js/min/theme.min.js
+js/theme.js
+scss/_about.scss
+scss/_business.scss
+scss/_cuntrap.scss
+scss/_footer.scss
+scss/_header.scss
+scss/_passport.scss
+scss/_prefix.scss
+scss/_program.scss
+scss/_responsive.scss
+scss/_slider.scss
+scss/_testimonials.scss
+scss/_variables.scss
+scss/style.scss
+vendors/Counter-Up/jquery.counterup.min.js
+vendors/Counter-Up/waypoints.min.js
+vendors/font-awesome/css/font-awesome.min.css
+vendors/font-awesome/fonts/FontAwesome.otf
+vendors/font-awesome/fonts/fontawesome-webfont.eot
+vendors/font-awesome/fonts/fontawesome-webfont.svg
+vendors/font-awesome/fonts/fontawesome-webfont.ttf
+vendors/font-awesome/fonts/fontawesome-webfont.woff
+vendors/font-awesome/fonts/fontawesome-webfont.woff2
+vendors/jQuery_ui/images/ui-icons_444444_256x240.png
+vendors/jQuery_ui/images/ui-icons_555555_256x240.png
+vendors/jQuery_ui/images/ui-icons_777620_256x240.png
+vendors/jQuery_ui/images/ui-icons_777777_256x240.png
+vendors/jQuery_ui/images/ui-icons_cc0000_256x240.png
+vendors/jQuery_ui/images/ui-icons_ffffff_256x240.png
+vendors/jQuery_ui/jquery-ui.min.css
+vendors/jQuery_ui/jquery-ui.min.js
+vendors/lightbox/css/lightbox.css
+vendors/lightbox/images/close.png
+vendors/lightbox/images/loading.gif
+vendors/lightbox/images/next.png
+vendors/lightbox/images/prev.png
+vendors/lightbox/js/lightbox.js
+vendors/linearicons/fonts/Linearicons-Free.eot
+vendors/linearicons/fonts/Linearicons-Free.svg
+vendors/linearicons/fonts/Linearicons-Free.ttf
+vendors/linearicons/fonts/Linearicons-Free.woff
+vendors/linearicons/fonts/Linearicons-Free.woff2
+vendors/linearicons/linearicons-1.0.0.css
+vendors/owl_carousel/owl.carousel.css
+vendors/owl_carousel/owl.carousel.min.js
+vendors/stellar/jquery.stellar.js
+vendors/wow-js/animate.css
+vendors/wow-js/wow.min.js
+

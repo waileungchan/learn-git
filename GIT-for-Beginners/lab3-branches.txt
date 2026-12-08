@@ -1,0 +1,204 @@
+sarah@dev01 ~ ➜  pwd
+/home/sarah
+
+sarah@dev01 ~ ➜  ls
+story-blog  website
+
+sarah@dev01 ~ ➜  cd story-blog/
+
+sarah@dev01 story-blog on  master ➜  ls
+lion-and-mouse.txt
+
+sarah@dev01 story-blog on  master ➜  git log
+commit 0ea98c2627e4b53bd8cd2e22770c50f6f2c83daa (HEAD -> master)
+Author: sarah <sarah@example.com>
+Date:   Fri Dec 4 15:23:39 2026 +0000
+
+    Added the lion and mouse story
+
+sarah@dev01 story-blog on  master ➜  git checkout -b story/frogs-and-ox
+Switched to a new branch 'story/frogs-and-ox'
+
+sarah@dev01 story-blog on  story/frogs-and-ox ➜  git log
+commit 0ea98c2627e4b53bd8cd2e22770c50f6f2c83daa (HEAD -> story/frogs-and-ox, master)
+Author: sarah <sarah@example.com>
+Date:   Fri Dec 4 15:23:39 2026 +0000
+
+    Added the lion and mouse story
+
+sarah@dev01 story-blog on  story/frogs-and-ox ➜  cat frogs-and-ox.txt
+--------------------------------------------
+      THE FROGS AND THE OX
+--------------------------------------------
+
+An Ox came down to a reedy pool to drink. As he splashed heavily into the water, he crushed a young Frog into the mud.
+
+The old Frog soon missed the little one and asked his brothers and sisters what had become of him.
+
+"A great big monster," said one of them, "stepped on little brother with one of his huge feet!"
+
+"Big, was he!" said the old Frog, puffing herself up. "Was he as big as this?"
+
+"Oh, much ....
+sarah@dev01 story-blog on  story/frogs-and-ox [?] ➜  git status
+On branch story/frogs-and-ox
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        frogs-and-ox.txt
+
+nothing added to commit but untracked files present (use "git add" to track)
+
+sarah@dev01 story-blog on  story/frogs-and-ox [?] ➜  git add .
+
+sarah@dev01 story-blog on  story/frogs-and-ox [+] ➜  git status
+On branch story/frogs-and-ox
+Changes to be committed:
+  (use "git restore --staged <file>..." to unstage)
+        new file:   frogs-and-ox.txt
+
+
+sarah@dev01 story-blog on  story/frogs-and-ox [+] ➜  git commit -m "Add incomplete frogs-and-ox story"
+[story/frogs-and-ox b2c1fef] Add incomplete frogs-and-ox story
+ 1 file changed, 13 insertions(+)
+ create mode 100644 frogs-and-ox.txt
+
+sarah@dev01 story-blog on  story/frogs-and-ox ➜  git status
+On branch story/frogs-and-ox
+nothing to commit, working tree clean
+
+sarah@dev01 story-blog on  story/frogs-and-ox ➜  git log
+commit b2c1fef3d51776abefdc3081ee35e38205e9a753 (HEAD -> story/frogs-and-ox)
+Author: sarah <sarah@example.com>
+Date:   Fri Dec 4 15:32:57 2026 +0000
+
+    Add incomplete frogs-and-ox story
+
+commit 0ea98c2627e4b53bd8cd2e22770c50f6f2c83daa (master)
+Author: sarah <sarah@example.com>
+Date:   Fri Dec 4 15:23:39 2026 +0000
+
+    Added the lion and mouse story
+
+sarah@dev01 story-blog on  story/frogs-and-ox ➜  git checkout master
+Switched to branch 'master'
+
+sarah@dev01 story-blog on  master ➜  vim lion-and-mouse.txt
+-bash: vim: command not found
+
+sarah@dev01 story-blog on  master ✖ nano lion-and-mouse.txt
+
+sarah@dev01 story-blog on  master [!] ➜  nano lion-and-mouse.txt
+
+sarah@dev01 story-blog on  master [!] ➜  ls
+lion-and-mouse.txt
+
+sarah@dev01 story-blog on  master [!] ➜  git status
+On branch master
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+        modified:   lion-and-mouse.txt
+
+no changes added to commit (use "git add" and/or "git commit -a")
+
+sarah@dev01 story-blog on  master [!] ➜  git add lion-and-mouse.txt
+
+sarah@dev01 story-blog on  master [+] ➜  git commit -m "Fix typo in story title"
+[master 16a42fb] Fix typo in story title
+ 1 file changed, 2 insertions(+), 2 deletions(-)
+
+sarah@dev01 story-blog on  master ➜  git log --oneline
+16a42fb (HEAD -> master) Fix typo in story title
+0ea98c2 Added the lion and mouse story
+
+sarah@dev01 story-blog on  master ➜  git checkout story/frogs-and-ox
+Switched to branch 'story/frogs-and-ox'
+
+sarah@dev01 story-blog on  story/frogs-and-ox ➜  vi
+.git/               frogs-and-ox.txt    lion-and-mouse.txt
+
+sarah@dev01 story-blog on  story/frogs-and-ox ➜  vi
+.git/               frogs-and-ox.txt    lion-and-mouse.txt
+
+sarah@dev01 story-blog on  story/frogs-and-ox ➜  vi frogs-and-ox.txt
+
+sarah@dev01 story-blog on  story/frogs-and-ox [!] ➜  vi frogs-and-ox.txt
+
+sarah@dev01 story-blog on  story/frogs-and-ox [!] ➜  git status
+On branch story/frogs-and-ox
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+        modified:   frogs-and-ox.txt
+
+no changes added to commit (use "git add" and/or "git commit -a")
+
+sarah@dev01 story-blog on  story/frogs-and-ox [!] ➜  git add frogs-and-ox.txt
+
+sarah@dev01 story-blog on  story/frogs-and-ox [+] ➜  git commit -m "Completed frogs-and-ox story"
+[story/frogs-and-ox 94dd2bd] Completed frogs-and-ox story
+ 1 file changed, 7 insertions(+), 1 deletion(-)
+
+sarah@dev01 story-blog on  story/frogs-and-ox ➜  cd
+
+sarah@dev01 ~ ➜  cd website/
+
+sarah@dev01 website on  master ➜  git branch
+  feature/cart
+  feature/checkout
+  feature/signout
+  feature/signup
+* master
+
+sarah@dev01 website on  master ➜  git log --oneline
+83fe01e (HEAD -> master) Added main page
+
+sarah@dev01 website on  master ➜  git checkout feature/signout
+Switched to branch 'feature/signout'
+
+sarah@dev01 website on  feature/signout ➜  git log --oneline
+0096af2 (HEAD -> feature/signout) Add signout page
+61517c9 (feature/signup) Add signup page
+83fe01e (master) Added main page
+
+sarah@dev01 website on  feature/signout ➜  git log
+commit 0096af208f5d8f8693dcd97671a61341c736cfa3 (HEAD -> feature/signout)
+Author: sarah <sarah@example.com>
+Date:   Fri Dec 4 15:23:39 2026 +0000
+
+    Add signout page
+
+commit 61517c965b987f761804c4d26cd5355d55acdc69 (feature/signup)
+Author: sarah <sarah@example.com>
+Date:   Fri Dec 4 15:23:39 2026 +0000
+
+    Add signup page
+
+commit 83fe01e79d9fa0cf7e587241c0f43b094c33aebe (master)
+Author: sarah <sarah@example.com>
+Date:   Fri Dec 4 15:23:39 2026 +0000
+
+    Added main page
+
+sarah@dev01 website on  feature/signout ➜  git checkout feature/checkout
+Switched to branch 'feature/checkout'
+
+sarah@dev01 website on  feature/checkout ➜  git log
+commit b5007f03ca64891246b3a07a1ed06890b4e0333b (HEAD -> feature/checkout)
+Author: sarah <sarah@example.com>
+Date:   Fri Dec 4 15:23:39 2026 +0000
+
+    Add checkout page
+
+commit 4d3990212005209dcb80c6414d60152572634ff2 (feature/cart)
+Author: sarah <sarah@example.com>
+Date:   Fri Dec 4 15:23:39 2026 +0000
+
+    Add cart page
+
+commit 83fe01e79d9fa0cf7e587241c0f43b094c33aebe (master)
+Author: sarah <sarah@example.com>
+Date:   Fri Dec 4 15:23:39 2026 +0000
+
+    Added main page
+

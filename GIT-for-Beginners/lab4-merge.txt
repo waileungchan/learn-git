@@ -1,0 +1,91 @@
+sarah@dev01 ~ ➜  cd story-blog/
+
+sarah@dev01 story-blog on  story/frogs-and-ox ➜  git checkout master
+Switched to branch 'master'
+
+sarah@dev01 story-blog on  master ➜  ls
+lion-and-mouse.txt
+
+sarah@dev01 story-blog on  master ➜  git branch
+* master
+  story/frogs-and-ox
+
+sarah@dev01 story-blog on  master ➜  git log
+commit e11b8b0a2d6e18bdc1e5322d0217c3497f6c11c0 (HEAD -> master)
+Author: sarah <sarah@example.com>
+Date:   Fri Dec 4 15:49:07 2026 +0000
+
+    Fix typo in story title
+
+commit 5732c6d06b4d7c025f9780bc8b8f5d3f06098167
+Author: sarah <sarah@example.com>
+Date:   Fri Dec 4 15:49:07 2026 +0000
+
+    Added the lion and mouse story
+
+sarah@dev01 story-blog on  master ➜  git checkout story/frogs-and-ox
+Switched to branch 'story/frogs-and-ox'
+
+sarah@dev01 story-blog on  story/frogs-and-ox ➜  git log
+commit ebc7167f0c5437e707fd80c6992fd3bdcc80e9bb (HEAD -> story/frogs-and-ox)
+Author: sarah <sarah@example.com>
+Date:   Fri Dec 4 15:49:07 2026 +0000
+
+    Completed frogs-and-ox story
+
+commit 11994837cd0c541911dc61ad1abf952a7058e90b
+Author: sarah <sarah@example.com>
+Date:   Fri Dec 4 15:49:07 2026 +0000
+
+    Add incomplete frogs-and-ox story
+
+commit 5732c6d06b4d7c025f9780bc8b8f5d3f06098167
+Author: sarah <sarah@example.com>
+Date:   Fri Dec 4 15:49:07 2026 +0000
+
+    Added the lion and mouse story
+
+sarah@dev01 story-blog on  story/frogs-and-ox ➜  git checkout master
+Switched to branch 'master'
+
+sarah@dev01 story-blog on  master ➜  git merge story/frogs-and-ox
+Merge made by the 'ort' strategy.
+ frogs-and-ox.txt | 19 +++++++++++++++++++
+ 1 file changed, 19 insertions(+)
+ create mode 100644 frogs-and-ox.txt
+
+sarah@dev01 story-blog on  master ➜  git log
+commit 378f659bc056d25311201ce836d27ea1456e2b34 (HEAD -> master)
+Merge: e11b8b0 ebc7167
+Author: sarah <sarah@example.com>
+Date:   Fri Dec 4 16:00:47 2026 +0000
+
+    Merge branch 'story/frogs-and-ox'
+
+commit e11b8b0a2d6e18bdc1e5322d0217c3497f6c11c0
+Author: sarah <sarah@example.com>
+Date:   Fri Dec 4 15:49:07 2026 +0000
+
+    Fix typo in story title
+
+commit ebc7167f0c5437e707fd80c6992fd3bdcc80e9bb (story/frogs-and-ox)
+Author: sarah <sarah@example.com>
+Date:   Fri Dec 4 15:49:07 2026 +0000
+
+    Completed frogs-and-ox story
+
+commit 5732c6d06b4d7c025f9780bc8b8f5d3f06098167
+Author: sarah <sarah@example.com>
+Date:   Fri Dec 4 15:49:07 2026 +0000
+
+    Added the lion and mouse story
+
+commit 11994837cd0c541911dc61ad1abf952a7058e90b
+Author: sarah <sarah@example.com>
+Date:   Fri Dec 4 15:49:07 2026 +0000
+
+    Add incomplete frogs-and-ox story
+
+sarah@dev01 story-blog on  master ➜  ls
+frogs-and-ox.txt    lion-and-mouse.txt
+
